@@ -204,6 +204,8 @@ npx playwright test --headed
 
 Durante a execução dos testes foram identificadas falhas funcionais, problemas de integração entre frontend e backend e inconsistências no tratamento de erros da API.
 
+A aplicação não possui mecanismo de autenticação/autorização implementado, permitindo acesso irrestrito às funcionalidades e endpoints da API. Recomenda-se futuramente a implementação de controle de acesso e gerenciamento de usuários para aumento da segurança da aplicação.
+
 Também foram desenvolvidos cenários iniciais de automação UI utilizando Playwright, contemplando validações de navegação e regras de obrigatoriedade de campos.
 
-Todas as evidências, bugs e casos de teste encontram-se documentados neste repositório.
+Todas as evidências, bugs e casos de teste estão documentados neste repositório.
