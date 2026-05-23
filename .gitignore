@@ -1,0 +1,23 @@
+# Node / Playwright
+node_modules/
+playwright-report/
+test-results/
+playwright/.cache/
+
+# .NET
+bin/
+obj/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Frontend build
+dist/
